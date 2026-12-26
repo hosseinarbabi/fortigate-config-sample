@@ -1,0 +1,22 @@
+{
+  "hostname": "SAMPLE-SITE-01",
+  "lan_interface": "internal",
+  "wan": { "interface": "wan1", "ip": "192.0.2.10/24", "gateway": "192.0.2.1" },
+  "vlans": [
+    {
+      "name": "office",
+      "id": 10,
+      "ip": "10.10.10.1/24",
+      "dhcp": { "start": "10.10.10.100", "end": "10.10.10.200" },
+      "internet_services": ["DNS", "HTTP", "HTTPS"]
+    },
+    {
+      "name": "guest",
+      "id": 20,
+      "ip": "10.10.20.1/24",
+      "dhcp": { "start": "10.10.20.100", "end": "10.10.20.200" },
+      "internet_services": ["DNS", "HTTPS"]
+    },
+    { "name": "cameras", "id": 30, "ip": "10.10.30.1/24" }
+  ]
+}
